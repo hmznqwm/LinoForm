@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png?v=2" alt="LinoForm Logo" width="140" />
+  <img src="assets/logo.png?v=3" alt="LinoForm Logo" width="230" />
 </p>
 
 <h1 align="center">LinoForm</h1>
